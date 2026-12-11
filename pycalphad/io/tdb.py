@@ -1,1 +1,1 @@
-    return sympify(expr_string).xreplace(get_supported_variables())
+PLACEHOLDER_CONTENT_WILL_BE_SET_BY_POWERSHELL
